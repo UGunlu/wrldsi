@@ -1,6 +1,366 @@
 {
   "articles": [
     {
+      "id": "eaf0444475a5f74f",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-11T18:23:07Z",
+      "language": "en",
+      "sourceSummary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…"
+    },
+    {
+      "id": "34c9d7b5e73b0d86",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "language": "en",
+      "sourceSummary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "id": "d694c57577fcfe2a",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of…"
+    },
+    {
+      "id": "26e0fb1bc850cab1",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability…"
+    },
+    {
+      "id": "0198cb09b7696d6c",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words…"
+    },
+    {
+      "id": "e51dd392bf715742",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective…"
+    },
+    {
+      "id": "6db81dfc3c23b9b7",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into…"
+    },
+    {
+      "id": "1709f7cdd58c68e1",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was…"
+    },
+    {
+      "id": "79b37b86ad325ea0",
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in…"
+    },
+    {
+      "id": "de8efe58d9471f50",
+      "title": "Personal Agent Market with Verification",
+      "url": "https://arxiv.org/abs/2612.15861",
+      "source": "arXiv · Artificial Intelligence",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "language": "en",
+      "sourceSummary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We…"
+    },
+    {
+      "id": "e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "language": "en",
+      "sourceSummary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+      "id": "3b891474f1ec041d",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "5232e4b68b587092",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "413991a54afca56a",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T19:15:09Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "6aa30f785d4a7dc8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-10T17:06:40Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "33270ab39ee3c0db",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T15:05:52Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "41662e5aecd5b067",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "id": "cf030aa2cfc26279",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "language": "en",
+      "sourceSummary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "id": "454c1a6080b4d980",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-10T13:59:25Z",
+      "language": "en",
+      "sourceSummary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "262bf506e3e1dae9",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "language": "en",
+      "sourceSummary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "id": "83f53d7fcbd43b0d",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T09:18:08Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "4009cd96dd729370",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+    },
+    {
+      "id": "cfa192dac0f252fe",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "e139230d88f71be2",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "361e2de483d07cc4",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "language": "en",
+      "sourceSummary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "language": "en",
+      "sourceSummary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "id": "9d71440dbde09867",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-09T14:54:05Z",
+      "language": "en",
+      "sourceSummary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a…"
+    },
+    {
+      "id": "34ea868c5a2e5c0f",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-09T14:22:13Z",
+      "language": "en",
+      "sourceSummary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…"
+    },
+    {
+      "id": "d07834eb3d561c92",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "language": "en",
+      "sourceSummary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+    },
+    {
+      "id": "bf46f0cae61eb4cb",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "language": "en",
+      "sourceSummary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will…"
+    },
+    {
+      "id": "bc6025967d0f52e6",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "8357303e61c7e771",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-07T18:28:21Z",
+      "language": "en",
+      "sourceSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely…"
+    },
+    {
+      "id": "0eef94f89e043963",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-07T11:21:08Z",
+      "language": "en",
+      "sourceSummary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked…"
+    },
+    {
+      "id": "30c810b4a78b9e39",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "language": "en",
+      "sourceSummary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users…"
+    },
+    {
+      "id": "75746718e51c505f",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "language": "en",
+      "sourceSummary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line…"
+    },
+    {
+      "id": "44bff40c9fe9a872",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-01T17:01:46Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "8865f1872d6a4d13",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-01T16:58:29Z",
+      "language": "en",
+      "sourceSummary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "id": "10ef75306f1db512",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-11-24T13:07:53Z",
+      "language": "en",
+      "sourceSummary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+    },
+    {
+      "id": "3ffa5c39e01e3431",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-11-23T16:59:40Z",
+      "language": "en",
+      "sourceSummary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+    },
+    {
       "id": "f1d2125c10ab9bae",
       "title": "GardenBench: A lightweight, daily evaluation of LLM capabilities",
       "url": "https://arxiv.org/abs/2610.23866",
