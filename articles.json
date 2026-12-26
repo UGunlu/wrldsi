@@ -1,6 +1,294 @@
 {
   "articles": [
     {
+      "id": "aacc14d8104b77ee",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "language": "en",
+      "sourceSummary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…"
+    },
+    {
+      "id": "a04b944b7d212d5a",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-23T17:00:00Z",
+      "language": "en",
+      "sourceSummary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…"
+    },
+    {
+      "id": "77dd9fc472c29988",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-23T17:00:00Z",
+      "language": "en",
+      "sourceSummary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022,…"
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "language": "en",
+      "sourceSummary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+      "id": "485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "language": "en",
+      "sourceSummary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "3df0162a4f68cdb9",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-22T14:02:46Z",
+      "language": "en",
+      "sourceSummary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "id": "bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "id": "2889e1671b08483a",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-22T10:00:00Z",
+      "language": "en",
+      "sourceSummary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of…"
+    },
+    {
+      "id": "f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+    },
+    {
+      "id": "9ac25fc99c044337",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-21T19:26:41Z",
+      "language": "en",
+      "sourceSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…"
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-21T17:08:49Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "language": "en",
+      "sourceSummary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21T05:44:00Z",
+      "language": "en",
+      "sourceSummary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "id": "69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T19:24:18Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "ee706ac258555a12",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "ae3d9de5f0b57572",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-17T09:40:09Z",
+      "language": "en",
+      "sourceSummary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…"
+    },
+    {
+      "id": "995fb32450b59999",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "41ca1e71c1d1023b",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "f2fa605e58ec3ccf",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-16T20:03:38Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "ec20092f3711ddfa",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-16T16:00:35Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "7ab54a461168ded8",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "language": "en",
+      "sourceSummary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…"
+    },
+    {
+      "id": "c53bd663f882149e",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-16T13:30:00Z",
+      "language": "en",
+      "sourceSummary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…"
+    },
+    {
+      "id": "b274f631b75044d1",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "6b2e7b3a5c370fec",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T18:01:30Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "eae2e5f8a61966bb",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T17:53:30Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "5efddc4eda891ef0",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15T09:55:26Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
+      "id": "34c9d7b5e73b0d86",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "language": "en",
+      "sourceSummary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "id": "6aa30f785d4a7dc8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-10T17:06:40Z",
+      "language": "en",
+      "sourceSummary": ""
+    },
+    {
       "id": "f1d2125c10ab9bae",
       "title": "GardenBench: A lightweight, daily evaluation of LLM capabilities",
       "url": "https://arxiv.org/abs/2610.23866",
